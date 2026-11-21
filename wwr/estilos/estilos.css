@@ -1,0 +1,299 @@
+
+/* =========================================
+   WDD130 - ATUALIZAÇÃO DA PÁGINA SOBRE
+   AVENTURA RADICAL RAFTING
+========================================= */
+
+/* CABEÇALHO COM CSS GRID */
+
+.site-header {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+
+    width: min(100% - 2rem, 1200px);
+    min-height: 130px;
+    padding: 1rem 1.5rem;
+}
+
+/* LOGOTIPO */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.brand img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+/* NAVEGAÇÃO COM FLEXBOX */
+
+.main-nav {
+    width: 100%;
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    list-style: none;
+}
+
+.main-nav li {
+    display: flex;
+}
+
+.main-nav a {
+    display: block;
+    padding: 0.8rem 1rem;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* IMAGENS */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* SEÇÃO HISTÓRIA */
+
+.history-section {
+    width: 100%;
+    margin: 1.5rem 0;
+    padding: 2rem;
+
+    background-color: #e5edf1;
+    border-radius: 8px;
+}
+
+.history-section h2 {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: var(--cor-primaria);
+    font-size: 2rem;
+}
+
+.history-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.history-content p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.history-content img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* SEÇÃO DE AVENTURAS */
+
+.adventure-section {
+    width: 100%;
+    margin: 1.5rem 0;
+    padding: 2rem 1.5rem;
+
+    background-color: #ffffff;
+    border: 1px solid #d2dce2;
+    border-radius: 8px;
+}
+
+.adventure-section h2 {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: var(--cor-primaria);
+    font-size: 2rem;
+}
+
+/* GALERIA COM CINCO IMAGENS */
+
+.adventure-gallery {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1rem;
+    align-items: start;
+}
+
+.adventure-gallery figure {
+    margin: 0;
+    text-align: center;
+}
+
+.adventure-gallery img {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 7px;
+    box-shadow: 0 3px 9px rgba(0, 0, 0, 0.15);
+    transition: transform 0.25s ease;
+}
+
+.adventure-gallery img:hover {
+    transform: scale(1.04);
+}
+
+.adventure-gallery figcaption {
+    padding-top: 0.6rem;
+    color: var(--cor-primaria);
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* RODAPÉ */
+
+.site-footer {
+    width: min(100% - 2rem, 1200px);
+    min-height: 110px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+
+    padding: 1.5rem 2rem;
+    margin: 0 auto;
+
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+}
+
+.site-footer p {
+    font-size: 0.85rem;
+}
+
+/* ÍCONES DAS REDES SOCIAIS */
+
+.redes-sociais {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+}
+
+.redes-sociais a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.redes-sociais img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+/* =========================================
+   RESPONSIVIDADE - TABLETS
+========================================= */
+
+@media screen and (max-width: 760px) {
+
+    .site-header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 1rem;
+    }
+
+    .main-nav ul {
+        justify-content: center;
+    }
+
+    .history-content {
+        grid-template-columns: 1fr;
+    }
+
+    .history-content img {
+        height: 240px;
+    }
+
+    .adventure-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .adventure-gallery img {
+        height: 170px;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .redes-sociais {
+        justify-content: center;
+    }
+}
+
+/* =========================================
+   RESPONSIVIDADE - CELULARES
+========================================= */
+
+@media screen and (max-width: 430px) {
+
+    .site-header {
+        width: 100%;
+        padding: 1rem 0.5rem;
+    }
+
+    .brand img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .main-nav ul {
+        gap: 0.2rem;
+    }
+
+    .main-nav a {
+        padding: 0.5rem;
+        font-size: 0.72rem;
+    }
+
+    .hero {
+        min-height: 620px;
+    }
+
+    .history-section {
+        padding: 1.2rem;
+    }
+
+    .adventure-section {
+        padding: 1.2rem 0.7rem;
+    }
+
+    .adventure-gallery {
+        grid-template-columns: 1fr;
+        gap: 1.3rem;
+    }
+
+    .adventure-gallery img {
+        height: 210px;
+    }
+
+    .site-footer {
+        width: 100%;
+        padding: 1.5rem 1rem;
+    }
+
+    .site-footer p {
+        font-size: 0.78rem;
+    }
+}
