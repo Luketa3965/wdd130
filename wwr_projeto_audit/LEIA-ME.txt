@@ -1,12 +1,12 @@
 # Projeto WWR — página Sobre Nós
 
-Esta pasta contém uma versão inicial funcional da página `sobre.html`, o CSS compartilhado, o JavaScript e imagens SVG locais de demonstração.
+Esta pasta contém uma versão inicial funcional da página `about.html`, o CSS compartilhado, o JavaScript e imagens SVG locais de demonstração.
 
 ## Como usar
 1. Extraia a pasta `wwr_projeto`.
-2. Copie a pasta `imagens`, `estilos`, `scripts` e o arquivo `sobre.html` para dentro da pasta `wwr` do seu repositório `wdd130`.
+2. Copie a pasta `imagens`, `estilos`, `scripts` e o arquivo `about.html` para dentro da pasta `wwr` do seu repositório `wdd130`.
 3. Se já houver um `rafting.css`, faça backup antes de substituir. Este CSS é uma folha completa de exemplo para esta página.
-4. Abra `sobre.html` com Five Server ou Live Server.
+4. Abra `about.html` com Five Server ou Live Server.
 5. Confira os caminhos das imagens e valide o HTML/CSS.
 6. Faça commit e push para o GitHub.
 
@@ -15,3 +15,8 @@ Esta pasta contém uma versão inicial funcional da página `sobre.html`, o CSS 
 - O projeto é focado na atividade da página Sobre Nós. Os links Início, Passeios e Contato são referências para páginas que devem existir no projeto completo; crie ou ajuste essas páginas conforme as tarefas do curso.
 - Não foi possível publicar no seu GitHub por este pacote. A publicação precisa ser feita na sua conta.
 - Confira os requisitos e a política de integridade acadêmica do curso antes de enviar trabalhos.
+
+
+## URL esperada pelo audit WDD130
+Depois de copiar os arquivos para a pasta `wwr` do repositório e publicar no GitHub Pages, teste:
+https://luketa3965.github.io/wdd130/wwr/about.html
