@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="DESAFIO DAS ÁGUAS">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b7dce8"/><stop offset="1" stop-color="#eef8fa"/></linearGradient></defs>
+  <rect width="900" height="520" fill="url(#sky)"/>
+  <path d="M0 260 180 95 330 245 490 75 690 255 810 120 900 230V520H0Z" fill="#477b69"/>
+  <path d="M0 320 160 190 300 330 470 175 650 330 790 205 900 300V520H0Z" fill="#285d50"/>
+  <path d="M0 330 Q170 275 300 355 T600 350 T900 325 V520H0Z" fill="#075b83"/>
+  <path d="M0 385 Q150 345 290 400 T590 390 T900 375" fill="none" stroke="#d9f6ff" stroke-width="20" opacity=".8"/>
+  <path d="M0 450 Q160 405 330 455 T660 445 T900 430" fill="none" stroke="#fff" stroke-width="12" opacity=".65"/>
+  <g transform="translate(350 300)"><path d="M-105 20 Q0 90 115 20 L80 78 Q0 120 -80 78Z" fill="#f47b32" stroke="#713d28" stroke-width="8"/><path d="M-75 24 70 24" stroke="#fff" stroke-width="7"/><circle cx="-45" cy="-8" r="17" fill="#f6b52e"/><circle cx="5" cy="-20" r="17" fill="#f6b52e"/><circle cx="52" cy="-5" r="17" fill="#f6b52e"/><path d="M-125 -35 95 90 M105 -45 -95 90" stroke="#633f2a" stroke-width="9" stroke-linecap="round"/></g>
+  <rect x="24" y="24" width="330" height="66" rx="12" fill="#073b5c" opacity=".88"/>
+  <text x="44" y="53" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#fff">DESAFIO DAS ÁGUAS</text>
+  <text x="44" y="77" font-family="Arial,sans-serif" font-size="14" fill="#fff">Sinta a força do rio</text>
+</svg>

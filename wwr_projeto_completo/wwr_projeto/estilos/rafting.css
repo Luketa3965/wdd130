@@ -1,0 +1,173 @@
+/* Aventura Radical Rafting | WDD130 */
+:root {
+  --navy: #073b5c;
+  --blue: #0d7896;
+  --gold: #f6b52e;
+  --pale: #eaf2f5;
+  --ink: #18313d;
+  --white: #fff;
+  --max-width: 1200px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #f8fbfc;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+img { display: block; max-width: 100%; }
+.site-header {
+  width: min(100%, var(--max-width));
+  min-height: 112px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 2fr;
+  align-items: center;
+  gap: 1.5rem;
+}
+.brand { display: flex; align-items: center; gap: .8rem; color: var(--navy); text-decoration: none; }
+.brand img { width: 76px; height: 76px; }
+.brand strong, .brand small { display: block; line-height: 1.15; }
+.brand strong { font-size: 1.15rem; }
+.brand small { margin-top: .25rem; letter-spacing: .2em; font-weight: 700; color: var(--blue); }
+.main-nav ul {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.main-nav a {
+  display: block;
+  padding: .7rem 1rem;
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.main-nav a:hover, .main-nav a:focus-visible, .main-nav a[aria-current="page"] {
+  color: var(--white);
+  background: var(--navy);
+}
+.hero {
+  position: relative;
+  width: min(100% - 2rem, var(--max-width));
+  min-height: 500px;
+  margin: 0 auto 2.5rem;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(3,35,54,.76), rgba(3,35,54,.15));
+  border-radius: 10px;
+}
+.hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; border-radius: 10px; }
+.hero-content { width: 100%; padding: 2rem; color: var(--white); text-align: center; text-shadow: 0 2px 5px #000; }
+.hero-content h1 { margin: 0 0 .5rem; font-size: clamp(2rem, 5vw, 3.5rem); }
+.hero-content p { margin: 0; font-size: clamp(1rem, 2vw, 1.4rem); font-weight: 700; }
+.mission-card {
+  position: absolute;
+  right: 1.5rem;
+  bottom: -2rem;
+  width: min(590px, 88%);
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--white);
+  border-left: 6px solid var(--gold);
+  border-radius: 8px;
+  box-shadow: 0 5px 18px rgba(0,0,0,.18);
+}
+.mission-card img { width: 150px; height: 115px; object-fit: cover; border-radius: 5px; }
+.mission-card h2 { margin: 0 0 .3rem; color: var(--navy); }
+.mission-card p { margin: 0; font-size: .92rem; }
+.history-section, .adventure-section {
+  width: min(100% - 2rem, var(--max-width));
+  margin: 3rem auto;
+  padding: 2rem;
+  border-radius: 9px;
+}
+.history-section { background: var(--pale); }
+.history-section h2, .adventure-section h2 {
+  margin: 0 0 1.5rem;
+  color: var(--navy);
+  text-align: center;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+.history-content {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr 1fr;
+  align-items: center;
+  gap: 1.5rem;
+}
+.history-content p { margin: 0; line-height: 1.8; }
+.history-content img { width: 100%; height: 230px; object-fit: cover; border-radius: 8px; }
+.adventure-section { background: var(--white); }
+.adventure-gallery {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 1rem;
+}
+.adventure-gallery figure { min-width: 0; margin: 0; text-align: center; }
+.adventure-gallery img {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+  border-radius: 7px;
+  box-shadow: 0 3px 10px rgba(0,0,0,.15);
+}
+.adventure-gallery figcaption { padding-top: .65rem; color: var(--navy); font-weight: 700; }
+.site-footer {
+  width: min(100%, var(--max-width));
+  min-height: 100px;
+  margin: 2rem auto 0;
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  color: var(--white);
+  background: var(--navy);
+}
+.site-footer p { margin: 0; font-size: .9rem; }
+.social-links { display: flex; align-items: center; gap: 1rem; }
+.social-links img { width: 34px; height: 34px; }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+@media (max-width: 800px) {
+  .site-header { grid-template-columns: 1fr; justify-items: center; gap: .7rem; }
+  .main-nav ul { justify-content: center; }
+  .history-content { grid-template-columns: 1fr 1fr; }
+  .history-content img { grid-column: 1 / -1; grid-row: 1; height: 260px; }
+  .adventure-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .mission-card { right: 1rem; bottom: -3rem; }
+  .hero { margin-bottom: 4rem; }
+}
+@media (max-width: 520px) {
+  .site-header { padding: .8rem; }
+  .main-nav ul { gap: .15rem; }
+  .main-nav a { padding: .55rem .6rem; font-size: .85rem; }
+  .hero { width: calc(100% - 1rem); min-height: 430px; margin-bottom: 8rem; }
+  .mission-card { left: 4%; right: 4%; bottom: -7rem; width: 92%; grid-template-columns: 95px 1fr; gap: .7rem; }
+  .mission-card img { width: 95px; height: 105px; }
+  .mission-card p { font-size: .82rem; }
+  .history-section, .adventure-section { width: calc(100% - 1rem); padding: 1.2rem; margin: 1.5rem auto; }
+  .history-content { grid-template-columns: 1fr; }
+  .history-content img { grid-column: auto; grid-row: auto; height: 210px; }
+  .adventure-gallery { grid-template-columns: 1fr 1fr; }
+  .adventure-gallery img { height: 130px; }
+  .site-footer { flex-direction: column; text-align: center; padding: 1.5rem 1rem; }
+}
