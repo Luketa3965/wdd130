@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -33,7 +34,7 @@
             max-width: 850px;
             margin: 30px auto;
             padding: 25px;
-            background: white;
+            background-color: white;
             border-radius: 10px;
         }
 
@@ -46,16 +47,32 @@
             font-weight: bold;
         }
 
+        a:hover {
+            color: #073b5c;
+        }
+
         footer {
             background-color: #073b5c;
             color: white;
             text-align: center;
             padding: 15px;
         }
+
+        @media (max-width: 600px) {
+            main {
+                margin: 15px;
+                padding: 20px;
+            }
+
+            header {
+                padding: 25px 10px;
+            }
+        }
     </style>
 </head>
 
 <body>
+
     <header>
         <h1>WDD130 | Lucas Moreira Domingos</h1>
         <p>Desenvolvimento Web</p>
@@ -80,13 +97,15 @@
         <h2>Projeto White Water Rafting</h2>
 
         <p>
-            <a href="wwr/about.html">Conheça minha página About Us</a>
+            Conheça meu projeto de rafting:
+            <a href="wwr/about.html">Página About Us</a>
         </p>
     </main>
 
     <footer>
         <p>&copy; 2026 Lucas Moreira Domingos | Jacareí - Brasil</p>
     </footer>
+
 </body>
 </html>
 ```
