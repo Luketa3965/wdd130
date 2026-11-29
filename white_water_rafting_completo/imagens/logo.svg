@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 180">
+<rect width="500" height="180" rx="24" fill="#ffffff"/>
+<path d="M25 100 Q80 35 135 100 T245 100" fill="none" stroke="#0d7896" stroke-width="17" stroke-linecap="round"/>
+<path d="M25 130 Q80 65 135 130 T245 130" fill="none" stroke="#f6b52e" stroke-width="12" stroke-linecap="round"/>
+<path d="M95 30 L130 78 L165 30" fill="none" stroke="#073b5c" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="265" y="78" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#073b5c">WHITE WATER</text>
+<text x="265" y="119" font-family="Arial,sans-serif" font-size="31" font-weight="bold" fill="#0d7896">RAFTING</text>
+<text x="267" y="145" font-family="Arial,sans-serif" font-size="13" letter-spacing="3" fill="#45606a">AVENTURA • NATUREZA • EMOÇÃO</text>
+</svg>

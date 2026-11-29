@@ -1,0 +1,29 @@
+WHITE WATER RAFTING — WDD130
+Desenvolvido por Lucas Moreira Domingos
+
+ESTRUTURA
+- index.html: página principal com estrutura Sobre Nós solicitada pelo avaliador
+- sobre.html: página complementar Sobre Nós
+- passeios.html: página de passeios
+- contato.html: página de contato
+- estilos/rafting.css: folha de estilos externa
+- imagens/: imagens vetoriais SVG locais
+
+COMO USAR
+1. Extraia o ZIP.
+2. Abra a pasta extraída no VS Code.
+3. Confira se index.html, estilos/ e imagens/ estão no mesmo nível.
+4. Abra index.html com Live Server ou publique na raiz do repositório GitHub Pages.
+
+PUBLICAÇÃO
+No terminal, dentro da pasta do repositório:
+git add .
+git commit -m "Adiciona projeto White Water Rafting completo"
+git push origin main
+
+OBSERVAÇÃO
+O relatório fornecido exige que a página avaliada tenha exatamente os elementos e caminhos indicados.
+Este pacote inclui os cinco elementos img da galeria, logo no header, imagem hero, imagem article,
+dois navs (cabeçalho e rodapé), CSS externo, duas sections e cinco figures.
+As imagens SVG são arquivos locais leves. Se o avaliador exigir especificamente extensões JPG/PNG,
+converta/substitua os arquivos e atualize os respectivos caminhos no HTML.
